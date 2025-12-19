@@ -1,0 +1,17 @@
+.line-chart {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    background: #181818;
+    padding: 32px 24px;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.15);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.line-chart .google-visualization-chart {
+    width: 100% !important;
+    height: 100% !important;
+}
